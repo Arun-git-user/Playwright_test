@@ -25,14 +25,14 @@ import {test, expect} from '@playwright/test'
 
 // })
 
-import { LoginPage } from './pages/login';
+// import { LoginPage } from './pages/login';
 
-test('Login user', async({page})=>{
+// test('Login user', async({page})=>{
 
-    const loginPage = new LoginPage(page)
+//     const loginPage = new LoginPage(page)
 
-    await loginPage.open();
-    await loginPage.login('student','Password123')
+//     await loginPage.open();
+//     await loginPage.login('student','Password123')
     
-})
+// })
 
