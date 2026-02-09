@@ -37,7 +37,7 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-    {name: 'setup', testMatch: /.*\.setup\.ts/ },
+    {name: 'setup',  testDir: './pages', testMatch: /pages\/.*\.setup\.ts/ },
     {
       name: 'chromium',
       dependencies: ['setup'],
